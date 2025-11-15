@@ -1,0 +1,87 @@
+# DEPENDENCIAS Y MÓDULOS
+/node_modules
+/app/node_modules
+/proyecto-registro/node_modules
+packages/*/node_modules
+**/node_modules/
+
+# NEXT.JS Y ARCHIVOS DE COMPILACIÓN
+/.next/
+out/
+dist/
+build/
+.cache/
+.next.cache/
+.next/static/
+.next/standalone/
+
+# ARCHIVOS DE EXPORTACIÓN ESTÁTICA
+/www/
+www/
+*.html~
+*.txt~
+
+# ARCHIVOS DE CONFIGURACIÓN Y VARIABLES
+.env
+.env.*
+!.env.example
+next-env.d.ts
+*.tsbuildinfo
+
+# LOGS Y TEMPORALES
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+*.tmp
+*.swp
+*.bak
+*.old
+
+# SISTEMAS DE DESPLIEGUE / CI
+.vercel/
+.netlify/
+firebase-debug.log
+.vscode/
+.idea/
+.DS_Store
+
+# ARCHIVOS DE SO / IDE / COMPILADORES
+Thumbs.db
+ehthumbs.db
+*.orig
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.iml
+
+# ARCHIVOS DE FLUTTER WEB / CAPACITOR / ANDROID STUDIO
+flutter_export_environment.sh
+android/.gradle/
+android/.idea/
+android/app/build/
+android/build/
+ios/Pods/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Generated.xcconfig
+
+# OTROS ARCHIVOS DE DESARROLLO
+*.tgz
+*.zip
+*.tar
+*.rar
+*.lock
+package-lock.json
+
+# ARCHIVOS GRANDES Y BINARIOS QUE NO SE DEBEN SUBIR
+*.dll
+*.exe
+*.so
+*.dylib
+*.a
+*.obj
+*.bin
+*.node

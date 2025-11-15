@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">aula-sensorial</string>
+    <string name="title_activity_main">aula-sensorial</string>
+    <string name="package_name">com.aula.sensorial</string>
+    <string name="custom_url_scheme">com.aula.sensorial</string>
+</resources>

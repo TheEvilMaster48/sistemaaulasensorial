@@ -1,0 +1,14 @@
+{
+  "appId": "com.aula.sensorial",
+  "appName": "aula-sensorial",
+  "webDir": "android/app/src/main/assets/www",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
